@@ -1,0 +1,2 @@
+# proqram-dunyasi
+Proqram -dunyasi
